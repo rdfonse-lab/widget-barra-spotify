@@ -12,7 +12,7 @@ Controle o app desktop do Spotify direto da barra de tarefas do Windows 11. Não
 
 - Mostra a música, o artista e a capa.
 - Toca, pausa, avança, volta, repete, liga o aleatório e curte.
-- Em clipes, mostra o vídeo acima do widget, sem interromper o áudio.
+- Em clipes e podcasts com vídeo, mostra a imagem acima do widget, sem interromper o áudio.
 - Aceita atalhos de teclado configuráveis.
 - Atualiza sozinho quando sai uma versão nova.
 - Aparece quando o Spotify tem uma música carregada e some quando ele fecha.
@@ -39,7 +39,7 @@ Para remover, execute `Desinstalar.bat`.
 
 ![Botões do widget: aleatório, anterior, tocar ou pausar, próxima, repetir, curtir, áudio ou vídeo, mostrar ou esconder vídeo](imagens/botoes.png)
 
-Os dois últimos botões só aparecem quando a música tem vídeo.
+Os dois últimos botões só aparecem quando a música ou o podcast tem vídeo.
 
 Clique com o botão direito no widget para mudar o visual, os atalhos, a miniatura de vídeo e as atualizações.
 
@@ -60,7 +60,6 @@ Para desligar, use botão direito > Atualizações. Quem tem a versão 1.1.0 pre
 ## Limites conhecidos
 
 - **Idioma:** testado com o Spotify em português. Em outros idiomas, a miniatura de vídeo pode não abrir.
-- **Podcasts com vídeo:** ainda não testados.
 - **Música já salva:** o coração abre a lista de playlists do Spotify, em vez de descurtir.
 - **Spotify só na bandeja:** o botão de curtir fica desativado.
 - **Atualizações do Spotify:** podem quebrar o botão de curtir e a miniatura.
