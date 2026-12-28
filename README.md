@@ -2,6 +2,8 @@
 
 Controle o app desktop do Spotify direto da barra de tarefas do Windows 11. Não pede login e não usa a API do Spotify.
 
+![Widget do Spotify na barra de tarefas, com um vídeo aberto logo acima dele](imagens/principal.png)
+
 **[Baixar a versão mais recente](https://github.com/rdfonse-lab/widget-barra-spotify/releases/latest)**
 
 > Projeto independente, sem vínculo com o Spotify. "Spotify" é marca da Spotify AB.
@@ -12,6 +14,7 @@ Controle o app desktop do Spotify direto da barra de tarefas do Windows 11. Não
 - Toca, pausa, avança, volta, repete, liga o aleatório e curte.
 - Em clipes, mostra o vídeo acima do widget, sem interromper o áudio.
 - Aceita atalhos de teclado configuráveis.
+- Atualiza sozinho quando sai uma versão nova.
 - Aparece quando o Spotify tem uma música carregada e some quando ele fecha.
 
 ## Requisitos
@@ -34,7 +37,25 @@ Para remover, execute `Desinstalar.bat`.
 
 ## Como usar
 
-Clique com o botão direito no widget para mudar o visual, os atalhos e a miniatura de vídeo.
+![Botões do widget: aleatório, anterior, tocar ou pausar, próxima, repetir, curtir, áudio ou vídeo, mostrar ou esconder vídeo](imagens/botoes.png)
+
+Os dois últimos botões só aparecem quando a música tem vídeo.
+
+Clique com o botão direito no widget para mudar o visual, os atalhos, a miniatura de vídeo e as atualizações.
+
+![Menu do botão direito com as opções da miniatura de vídeo](imagens/menu.png)
+
+### Estilos
+
+![Os cinco estilos visuais do widget](imagens/estilos.png)
+
+As imagens mostram o widget real com uma música fictícia, em um fundo ilustrativo. A cena do vídeo é um desenho.
+
+## Atualizações e privacidade
+
+O widget consulta o GitHub um minuto depois de abrir e a cada 6 horas. Se houver uma versão nova, ele confere a assinatura, instala e reabre, sem interromper a música. Essa é a única conexão que ele faz com a internet, e nenhum dado sobre você ou suas músicas é enviado. Como em qualquer download, o GitHub vê o seu endereço IP.
+
+Para desligar, use botão direito > Atualizações. Quem tem a versão 1.1.0 precisa instalar a 1.2.0 manualmente uma vez.
 
 ## Limites conhecidos
 
