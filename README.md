@@ -55,7 +55,7 @@ As imagens mostram o widget real com uma música fictícia, em um fundo ilustrat
 
 O widget consulta o GitHub um minuto depois de abrir e a cada 6 horas. Se houver uma versão nova, ele confere a assinatura, instala e reabre, sem interromper a música. Essa é a única conexão que ele faz com a internet, e nenhum dado sobre você ou suas músicas é enviado. Como em qualquer download, o GitHub vê o seu endereço IP.
 
-Para desligar, use botão direito > Atualizações. Quem tem a versão 1.1.0 precisa instalar a 1.2.0 manualmente uma vez.
+Para desligar, use botão direito > Atualizações. Quem tem a versão 1.1.0 precisa instalar a versão mais recente manualmente uma vez.
 
 ## Limites conhecidos
 
